@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SaaS Template</title>
+  <style>
+    /* ===== Global Styles ===== */
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: "Arial", sans-serif;
+    }
+
+    body {
+      background: linear-gradient(135deg, #0d1117, #0f3c1e, #0b6623);
+      color: white;
+      line-height: 1.6;
+      overflow-x: hidden;
+    }
+
+    a {
+      text-decoration: none;
+      color: inherit;
+    }
+
+    /* ===== Container ===== */
+    .hero {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 4rem 8%;
+      flex-wrap: wrap;
+    }
+
+    /* ===== Left Section ===== */
+    .hero-text {
+      flex: 1;
+      min-width: 320px;
+    }
+
+    .tag {
+      display: inline-block;
+      padding: 4px 12px;
+      border-radius: 50px;
+      background: rgba(0, 255, 100, 0.1);
+      border: 1px solid #8fffa5;
+      font-size: 0.8rem;
+      margin-bottom: 1rem;
+      color: #8fffa5;
+    }
+
+    .hero-text h1 {
+      font-size: 2.8rem;
+      font-weight: bold;
+    }
+
+    .hero-text h1 span {
+      color: #b8ff5e;
+    }
+
+    .hero-text p {
+      margin: 1rem 0;
+      max-width: 480px;
+      font-size: 1rem;
+      color: #cfcfcf;
+    }
+
+    .hero-text p strong {
+      color: #b8ff5e;
+    }
+
+    .buttons {
+      margin: 1.5rem 0;
+      display: flex;
+      gap: 1rem;
+      flex-wrap: wrap;
+    }
+
+    .btn-primary {
+      background: #b8ff5e;
+      color: #000;
+      padding: 0.8rem 1.6rem;
+      border-radius: 30px;
+      font-weight: bold;
+      border: none;
+      cursor: pointer;
+    }
+
+    .btn-secondary {
+      background: #111;
+      border: 1px solid #444;
+      padding: 0.8rem 1.6rem;
+      border-radius: 30px;
+      color: #fff;
+      cursor: pointer;
+    }
+
+    /* ===== Features ===== */
+    .features {
+      margin-top: 3rem;
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 2rem;
+      max-width: 700px;
+    }
+
+    .feature {
+      display: flex;
+      gap: 1rem;
+    }
+
+    .feature h3 {
+      font-size: 1rem;
+      font-weight: bold;
+    }
+
+    .feature p {
+      font-size: 0.9rem;
+      color: #aaa;
+    }
+
+    /* ===== Right Section (Chart Mock) ===== */
+    .hero-chart {
+      flex: 1;
+      min-width: 300px;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      margin-top: 2rem;
+    }
+
+    .chart-box {
+      background: rgba(255, 255, 255, 0.05);
+      padding: 1.5rem;
+      border-radius: 20px;
+      backdrop-filter: blur(10px);
+      width: 100%;
+      max-width: 380px;
+    }
+
+    .chart {
+      display: flex;
+      align-items: flex-end;
+      justify-content: space-between;
+      height: 180px;
+      margin-top: 1rem;
+    }
+
+    .bar {
+      width: 12%;
+      background: #b8ff5e;
+      border-radius: 6px;
+      position: relative;
+    }
+
+    .bar span {
+      position: absolute;
+      top: -25px;
+      left: 50%;
+      transform: translateX(-50%);
+      font-size: 0.8rem;
+      background: rgba(0, 0, 0, 0.7);
+      padding: 2px 6px;
+      border-radius: 10px;
+    }
+
+    .bar.dark {
+      background: #000;
+    }
+
+    .days {
+      display: flex;
+      justify-content: space-between;
+      margin-top: 0.5rem;
+      font-size: 0.8rem;
+      color: #ccc;
+    }
+
+    /* ===== Responsive ===== */
+    @media (max-width: 768px) {
+      .hero {
+        flex-direction: column;
+        text-align: center;
+      }
+
+      .buttons {
+        justify-content: center;
+      }
+
+      .features {
+        justify-items: center;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <section class="hero">
+    <!-- Left Section -->
+    <div class="hero-text">
+      <div class="tag">SAAS TEMPLATE</div>
+      <h1>Our Cutting Edge <span>Software</span> Solutions!</h1>
+      <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vivamus viverra commodo <strong>felis nec egestas</strong>. Suspendisse eu pellentesque massa. Etiam vel vulputate ex.</p>
+      <div class="buttons">
+        <button class="btn-primary">Start Your Free Trial</button>
+        <button class="btn-secondary">▶ Play Video</button>
+      </div>
+
+      <!-- Features -->
+      <div class="features">
+        <div class="feature">
+          <div>
+            <h3>Seamless Integration</h3>
+            <p>Lorem ipsum dolor sit amet, consectetur adipiscing.</p>
+          </div>
+        </div>
+        <div class="feature">
+          <div>
+            <h3>Innovative Design</h3>
+            <p>Lorem ipsum dolor sit amet, consectetur adipiscing.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Right Section -->
+    <div class="hero-chart">
+      <div class="chart-box">
+        <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Proin eu efficitur quam.</p>
+        <div class="chart">
+          <div class="bar" style="height:80px"><span>24%</span></div>
+          <div class="bar" style="height:120px"></div>
+          <div class="bar dark" style="height:60px"><span>16%</span></div>
+          <div class="bar" style="height:100px"></div>
+          <div class="bar dark" style="height:160px"><span>36%</span></div>
+          <div class="bar" style="height:120px"></div>
+        </div>
+        <div class="days">
+          <span>M</span><span>T</span><span>W</span><span>T</span><span>F</span><span>S</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</body>
+</html>
